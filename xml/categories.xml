@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categories>
+  <category id="1">ICED COFFEE BASED</category>
+  <category id="2">ICED NON-COFFEE</category>
+  <category id="3">FRAPPE COFFEE</category>
+  <category id="4">FRAPPE NON-COFFEE</category>
+  <category id="5">FRUIT SODA</category>
+  <category id="6">HOT COFFEE &amp; TEA</category>
+  <category id="7">ADD ONS</category>
+  <category id="8">STARTERS</category>
+  <category id="9">ALL DAY BREAKFAST</category>
+  <category id="10">MAINS</category>
+  <category id="11">PASTA</category>
+  <category id="12">SANDWICHES</category>
+  <category id="13">SALAD</category>
+  <category id="14">WAFFLES</category>
+  <category id="15">EXTRAS</category>
+</categories>

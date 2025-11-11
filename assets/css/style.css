@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600;700&display=swap');
+
+body {
+    background: #f5eee6;
+    font-family: 'Open Sans', Arial, sans-serif;
+    color: #3d2c1e;
+}
+
+.navbar-coffee {
+    background: #fffdfa;
+    box-shadow: 0 2px 12px rgba(111, 78, 55, 0.08);
+    border-bottom: 1.5px solid #e7d7c1;
+}
+.brand {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #6f4e37;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.logo-img {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+.btn-coffee {
+    background: #6f4e37;
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    font-weight: 600;
+    transition: background 0.2s, box-shadow 0.2s;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+.btn-coffee:hover {
+    background: #56351e;
+    box-shadow: 0 2px 8px rgba(111, 78, 55, 0.10);
+}
+.btn-pill {
+    border-radius: 50px !important;
+    min-width: 44px;
+    height: 44px;
+    font-size: 1.3rem;
+}
+.card, .coffee-card, .cart-card, .summary-card {
+    background: #fffdfa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(111, 78, 55, 0.10);
+    border: 1.5px solid #e7d7c1;
+}
+.table thead th {
+    color: #6f4e37;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1.1rem;
+    border-bottom: 2px solid #e7d7c1;
+}
+.table tbody tr {
+    transition: background 0.15s;
+}
+.table tbody tr:hover {
+    background: #f7f3ef;
+}
+.input-group .form-control, .form-control {
+    border-radius: 16px;
+    background: #fff;
+    border: 1.5px solid #e7d7c1;
+    font-size: 1.1rem;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+.btn-outline-secondary.btn-pill {
+    border-radius: 50px;
+    border: 1.5px solid #e7d7c1;
+    color: #6f4e37;
+    background: #fffdfa;
+    font-size: 1.3rem;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+.btn-outline-secondary.btn-pill:hover {
+    background: #f5eee6;
+    color: #56351e;
+}
+.btn-outline-danger {
+    border-radius: 50px;
+    border: 1.5px solid #e7d7c1;
+    color: #d32f2f;
+    background: #fffdfa;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+.btn-outline-danger:hover {
+    background: #fbe9e7;
+    color: #a31515;
+}
+.cart-img, .product-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(111, 78, 55, 0.10);
+    border: 2px solid #e7d7c1;
+}
+.summary-card {
+    background: #f7f3ef;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(111, 78, 55, 0.07);
+    border: 1.5px solid #e7d7c1;
+    padding: 2rem 2rem 1.5rem 2rem;
+    min-width: 320px;
+}
+.summary-card .total-label {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #6f4e37;
+    font-size: 1.2rem;
+}
+.summary-card .total-value {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #6f4e37;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+.card-title, .hero-title, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 700;
+    color: #6f4e37;
+}
+.toast {
+    border-radius: 16px;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 1.1rem;
+}
+.modal-content {
+    border-radius: 18px;
+    border: 1.5px solid #e7d7c1;
+}
+.form-label {
+    color: #6f4e37;
+    font-weight: 600;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+.form-select, .form-control {
+    border-radius: 16px;
+    border: 1.5px solid #e7d7c1;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+.pagination .page-link {
+    color: #6f4e37;
+    border-radius: 12px;
+    border: 1.5px solid #e7d7c1;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+.pagination .active .page-link {
+    background: #6f4e37;
+    color: #fff;
+    border-color: #6f4e37;
+}
+::-webkit-scrollbar {
+    width: 8px;
+    background: #f5eee6;
+}
+::-webkit-scrollbar-thumb {
+    background: #e7d7c1;
+    border-radius: 8px;
+}
+@media (max-width: 991.98px) {
+    .summary-card { margin-top: 2rem; min-width: unset; }
+}
+@media (max-width: 575.98px) {
+    .cart-img, .product-img { width: 56px; height: 56px; }
+    .summary-card { padding: 1.2rem 1rem; }
+}
+.toggle-password {
+    position: absolute;
+    right: 1.2rem;
+    top: 72%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 2;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    height: 24px;
+    width: 24px;
+    display: flex;
+    align-items: center;
+}
+.position-relative:focus-within .toggle-password,
+.position-relative:hover .toggle-password {
+    opacity: 1;
+}
+
+/* --- Admin Sidebar Styles --- */
+.sidebar {
+    min-height: 100vh;
+    background: #6f4e37;
+    color: #fff;
+    width: 240px;
+    max-width: 100%;
+    position: relative;
+    padding-right: 0;
+    overflow-y: auto;
+}
+.sidebar-logo-badge {
+    background: #fff;
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.sidebar-logo-badge img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+.sidebar a.active, .sidebar a:hover {
+    background: #a67c52;
+}
+
+@media (min-width: 768px) {
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        z-index: 100;
+    }
+}
+
+.user-sidebar {
+    background: #fffdfa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(111, 78, 55, 0.10);
+    border: 1.5px solid #e7d7c1;
+    min-height: unset;
+    color: #3d2c1e;
+}
+
+.dashboard-content {
+    padding: 32px 24px;
+    margin-top: 12px;
+}
+
+.btn-rounded {
+    border-radius: 24px !important;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.75rem 1.5rem;
+    height: 44px;
+}
+.btn-outline-secondary.btn-rounded {
+    border-width: 2px;
+    padding: 0.75rem 1.5rem;
+    height: 44px;
+}
+
+.sidebar, .sidebar * {
+    font-family: 'Poppins', Arial, sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 1.08rem !important;
+}
+.sidebar .fw-bold, .sidebar .active {
+    font-weight: 700 !important;
+}
+
+/* --- Admin Font: Poppins for everything --- */
+.admin-panel body,
+.admin-panel .sidebar, .admin-panel .sidebar *,
+.admin-panel .dashboard-content, .admin-panel .stat-card, .admin-panel .table, .admin-panel .btn, .admin-panel .form-label, .admin-panel .form-control, .admin-panel .form-select {
+    font-family: 'Poppins', Arial, sans-serif !important;
+    font-weight: 400;
+}
+.admin-panel .fw-bold, .admin-panel .sidebar .active {
+    font-weight: 700 !important;
+}
+
+/* --- User Side: Open Sans for body, Montserrat for headings/buttons, Playfair Display for logo/hero only --- */
+body:not(.admin-panel) {
+    font-family: 'Open Sans', Arial, sans-serif;
+    color: #3d2c1e;
+}
+.brand, .card-title, .hero-title, h1, h2, h3, h4, h5, h6, .btn, .btn-coffee, .btn-rounded, .form-label, .pagination .page-link {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 700;
+}
+.logo-img, .brand, .hero-title {
+    font-family: 'Playfair Display', serif !important;
+}

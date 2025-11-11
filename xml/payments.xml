@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payments>
+    <payment>
+        <id>1</id>
+        <user_id>3</user_id>
+        <username>mark</username>
+        <amount>250.00</amount>
+        <date>2024-05-23T14:30:00+08:00</date>
+        <method>Paypal</method>
+        <status>success</status>
+        <transaction_id>PAYID-123456789</transaction_id>
+        <items>
+            <item>
+                <product_id>12</product_id>
+                <name>Iced Coffee</name>
+                <quantity>2</quantity>
+                <price>100.00</price>
+            </item>
+            <item>
+                <product_id>15</product_id>
+                <name>Caramel Latte</name>
+                <quantity>1</quantity>
+                <price>50.00</price>
+            </item>
+        </items>
+    </payment>
+<payment><id>3</id><user_id>1000</user_id><username>admin</username><amount>610.00</amount><date>2025-05-23T21:09:18+02:00</date><method>Paypal</method><status>success</status><transaction_id>PAYID-6830c7de2d667</transaction_id><items><item><product_id>201</product_id><name>Ube Latte</name><quantity>1</quantity><price>160</price></item><item><product_id>202</product_id><name>Iced Latte</name><quantity>1</quantity><price>130</price></item><item><product_id>17</product_id><name>Java Chip</name><quantity>1</quantity><price>160</price></item><item><product_id>16</product_id><name>Tiramisu</name><quantity>1</quantity><price>160</price></item></items></payment><payment><id>4</id><user_id>3</user_id><username>mark</username><amount>130.00</amount><date>2025-05-23T21:10:11+02:00</date><method>Paypal</method><status>success</status><transaction_id>PAYID-6830c813d7bfc</transaction_id><items><item><product_id>202</product_id><name>Iced Latte</name><quantity>1</quantity><price>130</price></item></items></payment><payment><id>5</id><user_id>3</user_id><username>mark</username><amount>600.00</amount><date>2025-05-24T12:56:17+02:00</date><method>Paypal</method><status>success</status><transaction_id>PAYID-6831a5d19aca1</transaction_id><items><item><product_id>201</product_id><name>Ube Latte</name><quantity>1</quantity><price>160</price></item><item><product_id>202</product_id><name>Iced Latte</name><quantity>1</quantity><price>130</price></item><item><product_id>217</product_id><name>Brown Sugar Cinnamon Cream</name><quantity>1</quantity><price>160</price></item><item><product_id>213</product_id><name>Americano Sunrise</name><quantity>1</quantity><price>150</price></item></items></payment><payment><id>6</id><user_id>4</user_id><username>stevien</username><amount>400.00</amount><date>2025-05-24T16:10:11+02:00</date><method>Paypal</method><status>success</status><transaction_id>PAYID-6831d343231ef</transaction_id><items><item><product_id>203</product_id><name>Americano</name><quantity>2</quantity><price>100</price></item><item><product_id>76</product_id><name>Cheesy Bacon Fries</name><quantity>1</quantity><price>200</price></item></items></payment></payments>

@@ -1,0 +1,1362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <!-- ICED COFFEE BASED -->
+  <product id="201">
+    <name>Ube Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>97</stock>
+    <unit>cup</unit>
+    <description>Ube-flavored iced latte</description>
+    <image>prod_6831a6b8341442.48442895.jpg</image>
+    <tags>iced,coffee,sweet,ube</tags>
+    <order>1</order>
+  </product>
+  <product id="202">
+    <name>Iced Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>130</price>
+    <stock>44</stock>
+    <unit>cup</unit>
+    <description>Classic iced latte</description>
+    <image>iced_latte.jpg</image>
+    <tags>iced,coffee,classic</tags>
+    <order>2</order>
+  </product>
+  <product id="203">
+    <name>Americano</name>
+    <category>ICED COFFEE BASED</category>
+    <price>100</price>
+    <stock>48</stock>
+    <unit>cup</unit>
+    <description>Iced Americano</description>
+    <image>prod_6831a769349321.13166257.jpg</image>
+    <tags>iced,coffee,strong</tags>
+    <order>3</order>
+  </product>
+  <product id="204">
+    <name>Biscoff Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>180</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Biscoff-flavored iced latte</description>
+    <image>prod_6831a7dc1ce129.46279345.jpg</image>
+    <tags>iced,coffee,sweet,biscoff</tags>
+    <order>4</order>
+  </product>
+  <product id="205">
+    <name>Coffee Float</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced coffee with ice cream float</description>
+    <image>prod_6831a812d78f51.58133781.jpg</image>
+    <tags>iced,coffee,sweet,float</tags>
+    <order>5</order>
+  </product>
+  <product id="206">
+    <name>Dark Mocha</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Dark mocha iced coffee</description>
+    <image>prod_6831a830d72eb8.74059082.jpg</image>
+    <tags>iced,coffee,mocha,chocolate</tags>
+    <order>6</order>
+  </product>
+  <product id="207">
+    <name>Dirty Matcha</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced matcha with espresso shot</description>
+    <image>prod_6831a85db630d0.19463257.jpg</image>
+    <tags>iced,coffee,matcha,unique</tags>
+    <order>7</order>
+  </product>
+  <product id="208">
+    <name>White Mocha</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>White chocolate iced mocha</description>
+    <image>prod_6831a877343e12.62539805.jpg</image>
+    <tags>iced,coffee,mocha,white chocolate</tags>
+    <order>8</order>
+  </product>
+  <product id="209">
+    <name>Spanish Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Spanish-style iced latte</description>
+    <image>prod_6831a88e6148c8.47236955.jpg</image>
+    <tags>iced,coffee,spanish,sweet</tags>
+    <order>9</order>
+  </product>
+  <product id="210">
+    <name>Sea Salt Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced latte with sea salt cream</description>
+    <image>prod_6831a8c01ffff4.66217952.jpg</image>
+    <tags>iced,coffee,sea salt,creamy</tags>
+    <order>10</order>
+  </product>
+  <product id="211">
+    <name>Tiramisu Latte</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>49</stock>
+    <unit>cup</unit>
+    <description>Tiramisu-flavored iced latte</description>
+    <image>tiramisu_latte.jpg</image>
+    <tags>iced,coffee,tiramisu,sweet</tags>
+    <order>11</order>
+  </product>
+  <product id="212">
+    <name>Salted Caramel</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Salted caramel iced coffee</description>
+    <image>prod_6831a8f02cce08.30066032.jpg</image>
+    <tags>iced,coffee,caramel,sweet</tags>
+    <order>12</order>
+  </product>
+  <product id="213">
+    <name>Americano Sunrise</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>45</stock>
+    <unit>cup</unit>
+    <description>Americano with citrus twist</description>
+    <image>americano_sunrise.jpg</image>
+    <tags>iced,coffee,americano,citrus</tags>
+    <order>13</order>
+  </product>
+  <product id="214">
+    <name>Caramel Macchiato</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced caramel macchiato</description>
+    <image>prod_6831a914408c69.27063658.jpg</image>
+    <tags>iced,coffee,caramel,macchiato</tags>
+    <order>14</order>
+  </product>
+  <product id="215">
+    <name>Coconut Americano</name>
+    <category>ICED COFFEE BASED</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced americano with coconut flavor</description>
+    <image>prod_6831a93c1bd3e5.62119543.jpg</image>
+    <tags>iced,coffee,americano,coconut</tags>
+    <order>15</order>
+  </product>
+  <product id="216">
+    <name>Caramel Coffee Jelly</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Iced coffee with caramel and coffee jelly</description>
+    <image>prod_6831a9c6ef9b52.10330903.jpg</image>
+    <tags>iced,coffee,caramel,jelly</tags>
+    <order>16</order>
+  </product>
+  <product id="217">
+    <name>Brown Sugar Cinnamon Cream</name>
+    <category>ICED COFFEE BASED</category>
+    <price>160</price>
+    <stock>42</stock>
+    <unit>cup</unit>
+    <description>Iced coffee with brown sugar, cinnamon, and cream</description>
+    <image>brown_sugar_cinnamon_cream.jpg</image>
+    <tags>iced,coffee,brown sugar,cinnamon,cream</tags>
+    <order>17</order>
+  </product>
+  <!-- ICED NON-COFFEE -->
+  <product id="1">
+    <name>Milky Oreo</name>
+    <category>ICED NON-COFFEE</category>
+    <price>140</price>
+    <stock>39</stock>
+    <unit>cup</unit>
+    <description>Milky Oreo drink</description>
+    <image>prod_6831a9e548f5d3.86771201.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="2">
+    <name>Ube Cloud</name>
+    <category>ICED NON-COFFEE</category>
+    <price>140</price>
+    <stock>19</stock>
+    <unit>cup</unit>
+    <description>Ube Cloud drink</description>
+    <image>prod_6831aa0a3cdf61.30887735.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,new</tags>
+    <order>2</order>
+  </product>
+  <product id="3">
+    <name>Iced Choco</name>
+    <category>ICED NON-COFFEE</category>
+    <price>140</price>
+    <stock>49</stock>
+    <unit>cup</unit>
+    <description>Iced Choco drink</description>
+    <image>prod_6831aa32563e48.20953435.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,popular</tags>
+    <order>3</order>
+  </product>
+  <product id="4">
+    <name>Choco Float</name>
+    <category>ICED NON-COFFEE</category>
+    <price>160</price>
+    <stock>37</stock>
+    <unit>cup</unit>
+    <description>Choco Float drink</description>
+    <image>choco_float.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,popular</tags>
+    <order>4</order>
+  </product>
+  <product id="5">
+    <name>Choco Berry</name>
+    <category>ICED NON-COFFEE</category>
+    <price>150</price>
+    <stock>43</stock>
+    <unit>cup</unit>
+    <description>Choco Berry drink</description>
+    <image>prod_6831aaacd385e2.48197682.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>5</order>
+  </product>
+  <product id="6">
+    <name>Matcha Float</name>
+    <category>ICED NON-COFFEE</category>
+    <price>160</price>
+    <stock>48</stock>
+    <unit>cup</unit>
+    <description>Matcha Float drink</description>
+    <image>prod_6831aaba716e72.16976082.jpg</image>
+    <tags>cold,non-coffee,refreshing,creamy</tags>
+    <order>6</order>
+  </product>
+  <product id="7">
+    <name>Matcha Latte</name>
+    <category>ICED NON-COFFEE</category>
+    <price>150</price>
+    <stock>49</stock>
+    <unit>cup</unit>
+    <description>Matcha Latte drink</description>
+    <image>matcha_latte.jpg</image>
+    <tags>cold,non-coffee,refreshing,creamy</tags>
+    <order>7</order>
+  </product>
+  <product id="8">
+    <name>Blueberry Milk</name>
+    <category>ICED NON-COFFEE</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Blueberry Milk drink</description>
+    <image>prod_6831aac95ec395.79011954.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>8</order>
+  </product>
+  <product id="9">
+    <name>Honey Lemon</name>
+    <category>ICED NON-COFFEE</category>
+    <price>110</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Honey Lemon drink</description>
+    <image>prod_6831acd0b63283.53946282.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>9</order>
+  </product>
+  <product id="10">
+    <name>Strawberry Milk</name>
+    <category>ICED NON-COFFEE</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Strawberry Milk drink</description>
+    <image>prod_6831acd5b662c5.87310713.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>10</order>
+  </product>
+  <product id="11">
+    <name>Sea Salt Matcha</name>
+    <category>ICED NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Sea Salt Matcha drink</description>
+    <image>prod_6831acdd7a0184.46207369.jpg</image>
+    <tags>cold,non-coffee,refreshing,creamy</tags>
+    <order>11</order>
+  </product>
+  <product id="12">
+    <name>Strawberry Matcha</name>
+    <category>ICED NON-COFFEE</category>
+    <price>160</price>
+    <stock>49</stock>
+    <unit>cup</unit>
+    <description>Strawberry Matcha drink</description>
+    <image>strawberry_matcha.jpg</image>
+    <tags>cold,non-coffee,sweet,refreshing</tags>
+    <order>12</order>
+  </product>
+  <product id="13">
+    <name>Honey Lemon Yakult</name>
+    <category>ICED NON-COFFEE</category>
+    <price>130</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Honey Lemon Yakult drink</description>
+    <image>prod_6831ad3d280507.28587532.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>13</order>
+  </product>
+  <product id="14">
+    <name>Chocolate Peppermint</name>
+    <category>ICED NON-COFFEE</category>
+    <price>150</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Chocolate Peppermint drink</description>
+    <image>prod_6831ad459eb198.78703093.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>14</order>
+  </product>
+  <!-- FRAPPE COFFEE -->
+  <product id="15">
+    <name>Biscoff</name>
+    <category>FRAPPE COFFEE</category>
+    <price>180</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Biscoff frappe coffee</description>
+    <image>prod_6831ad4ac69667.68914017.jpg</image>
+    <tags>cold,coffee,sweet,creamy,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="16">
+    <name>Tiramisu</name>
+    <category>FRAPPE COFFEE</category>
+    <price>160</price>
+    <stock>47</stock>
+    <unit>cup</unit>
+    <description>Tiramisu frappe coffee</description>
+    <image>tiramisu_frappe.jpg</image>
+    <tags>cold,coffee,sweet,creamy</tags>
+    <order>2</order>
+  </product>
+  <product id="17">
+    <name>Java Chip</name>
+    <category>FRAPPE COFFEE</category>
+    <price>160</price>
+    <stock>47</stock>
+    <unit>cup</unit>
+    <description>Java Chip frappe coffee</description>
+    <image>java_chip_frappe.jpg</image>
+    <tags>cold,coffee,sweet,creamy,popular</tags>
+    <order>3</order>
+  </product>
+  <product id="18">
+    <name>Butter Pecan</name>
+    <category>FRAPPE COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Butter Pecan frappe coffee</description>
+    <image>prod_6831ad9eb68a89.39867547.jpg</image>
+    <tags>cold,coffee,sweet,creamy</tags>
+    <order>4</order>
+  </product>
+  <product id="19">
+    <name>Peppermint Mocha</name>
+    <category>FRAPPE COFFEE</category>
+    <price>180</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Peppermint Mocha frappe coffee</description>
+    <image>prod_6831ada4eb8464.01805571.jpg</image>
+    <tags>cold,coffee,sweet,creamy,popular</tags>
+    <order>5</order>
+  </product>
+  <product id="20">
+    <name>Caramel Coffee Jelly</name>
+    <category>FRAPPE COFFEE</category>
+    <price>160</price>
+    <stock>48</stock>
+    <unit>cup</unit>
+    <description>Caramel Coffee Jelly frappe coffee</description>
+    <image>caramel_coffee_jelly_frappe.jpg</image>
+    <tags>cold,coffee,sweet,creamy</tags>
+    <order>6</order>
+  </product>
+  <!-- FRAPPE NON-COFFEE -->
+  <product id="37">
+    <name>Ube</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Ube frappe non-coffee</description>
+    <image>prod_6831adabaa4b15.94243946.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="38">
+    <name>Matcha</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Matcha frappe non-coffee</description>
+    <image>prod_6831adb1405162.93989331.jpg</image>
+    <tags>cold,non-coffee,refreshing,creamy</tags>
+    <order>2</order>
+  </product>
+  <product id="39">
+    <name>Dark Chocolate</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Dark Chocolate frappe non-coffee</description>
+    <image>prod_6831adb730e8a4.39243285.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>3</order>
+  </product>
+  <product id="40">
+    <name>Cookies &amp; Cream</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>49</stock>
+    <unit>cup</unit>
+    <description>Cookies &amp; Cream frappe non-coffee</description>
+    <image>cookies_cream_frappe_noncoffee.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy,popular</tags>
+    <order>4</order>
+  </product>
+  <product id="41">
+    <name>Oreo Cheesecake</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Oreo Cheesecake frappe non-coffee</description>
+    <image>prod_6831ae0da22ae5.70265364.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>5</order>
+  </product>
+  <product id="42">
+    <name>Strawberry Matcha</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Strawberry Matcha frappe non-coffee</description>
+    <image>prod_6831ae12caaa38.81526434.jpg</image>
+    <tags>cold,non-coffee,sweet,refreshing</tags>
+    <order>6</order>
+  </product>
+  <product id="43">
+    <name>Strawberries &amp; Cream</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Strawberries &amp; Cream frappe non-coffee</description>
+    <image>strawberries_cream_frappe_noncoffee.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>7</order>
+  </product>
+  <product id="44">
+    <name>Blueberry Cheesecake</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Blueberry Cheesecake frappe non-coffee</description>
+    <image>prod_6831ae20bf1640.02720186.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>8</order>
+  </product>
+  <product id="45">
+    <name>Chocolate Peppermint</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Chocolate Peppermint frappe non-coffee</description>
+    <image>prod_6831ae27281f81.54987784.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>9</order>
+  </product>
+  <product id="46">
+    <name>Red Velvet Cheesecake</name>
+    <category>FRAPPE NON-COFFEE</category>
+    <price>160</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Red Velvet Cheesecake frappe non-coffee</description>
+    <image>prod_6831ae2ba033e1.49200360.jpg</image>
+    <tags>cold,non-coffee,sweet,creamy</tags>
+    <order>10</order>
+  </product>
+  <!-- FRUIT SODA -->
+  <product id="47">
+    <name>Lychee</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Lychee fruit soda with Nata or Popping Bobba</description>
+    <image>lychee_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>1</order>
+  </product>
+  <product id="48">
+    <name>Grapes</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Grapes fruit soda with Nata or Popping Bobba</description>
+    <image>grapes_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>2</order>
+  </product>
+  <product id="49">
+    <name>Blueberry</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Blueberry fruit soda with Nata or Popping Bobba</description>
+    <image>blueberry_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>3</order>
+  </product>
+  <product id="50">
+    <name>Strawberry</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Strawberry fruit soda with Nata or Popping Bobba</description>
+    <image>strawberry_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>4</order>
+  </product>
+  <product id="51">
+    <name>Green Apple</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Green Apple fruit soda with Nata or Popping Bobba</description>
+    <image>green_apple_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>5</order>
+  </product>
+  <product id="52">
+    <name>Honey Peach</name>
+    <category>FRUIT SODA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Honey Peach fruit soda with Nata or Popping Bobba</description>
+    <image>honey_peach_fruit_soda.jpg</image>
+    <tags>cold,non-coffee,refreshing</tags>
+    <order>6</order>
+  </product>
+  <!-- HOT COFFEE &amp; TEA -->
+  <product id="53">
+    <name>Latte</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>120</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Latte hot coffee or tea</description>
+    <image>latte_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,creamy,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="54">
+    <name>Matcha</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Matcha hot coffee or tea</description>
+    <image>matcha_hot_coffee_tea.jpg</image>
+    <tags>hot,non-coffee,refreshing,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="55">
+    <name>Spanish</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Spanish hot coffee or tea</description>
+    <image>spanish_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,strong</tags>
+    <order>3</order>
+  </product>
+  <product id="56">
+    <name>Chocolate</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>120</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Chocolate hot coffee or tea</description>
+    <image>chocolate_hot_coffee_tea.jpg</image>
+    <tags>hot,non-coffee,sweet,creamy</tags>
+    <order>4</order>
+  </product>
+  <product id="57">
+    <name>Americano</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Americano hot coffee or tea</description>
+    <image>americano_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,strong,popular</tags>
+    <order>5</order>
+  </product>
+  <product id="58">
+    <name>Dark Mocha</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Dark Mocha hot coffee or tea</description>
+    <image>dark_mocha_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,sweet,creamy</tags>
+    <order>6</order>
+  </product>
+  <product id="59">
+    <name>White Mocha</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>White Mocha hot coffee or tea</description>
+    <image>white_mocha_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,sweet,creamy</tags>
+    <order>7</order>
+  </product>
+  <product id="60">
+    <name>Salted Caramel</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Salted Caramel hot coffee or tea</description>
+    <image>salted_caramel_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,sweet,creamy,popular</tags>
+    <order>8</order>
+  </product>
+  <product id="61">
+    <name>Caramel Macchiato</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Caramel Macchiato hot coffee or tea</description>
+    <image>caramel_macchiato_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,sweet,creamy,popular</tags>
+    <order>9</order>
+  </product>
+  <product id="62">
+    <name>Chocolate Peppermint</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>140</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Chocolate Peppermint hot coffee or tea</description>
+    <image>chocolate_peppermint_hot_coffee_tea.jpg</image>
+    <tags>hot,coffee,sweet,creamy</tags>
+    <order>10</order>
+  </product>
+  <product id="63">
+    <name>Honey Citron</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Honey Citron hot coffee or tea</description>
+    <image>honey_citron_hot_coffee_tea.jpg</image>
+    <tags>hot,non-coffee,refreshing</tags>
+    <order>11</order>
+  </product>
+  <product id="64">
+    <name>Honey Citron &amp; Ginger</name>
+    <category>HOT COFFEE &amp; TEA</category>
+    <price>100</price>
+    <stock>50</stock>
+    <unit>cup</unit>
+    <description>Honey Citron &amp; Ginger hot coffee or tea</description>
+    <image>honey_citron_ginger_hot_coffee_tea.jpg</image>
+    <tags>hot,non-coffee,refreshing</tags>
+    <order>12</order>
+  </product>
+  <!-- ADD ONS -->
+  <product id="65">
+    <name>Nata</name>
+    <category>ADD ONS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Nata add on</description>
+    <image>nata_addon.jpg</image>
+    <tags>extra,topping</tags>
+    <order>1</order>
+  </product>
+  <product id="66">
+    <name>Syrup</name>
+    <category>ADD ONS</category>
+    <price>30</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Syrup add on</description>
+    <image>syrup_addon.jpg</image>
+    <tags>extra,flavor</tags>
+    <order>2</order>
+  </product>
+  <product id="67">
+    <name>Coffee Jelly</name>
+    <category>ADD ONS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Coffee Jelly add on</description>
+    <image>coffee_jelly_addon.jpg</image>
+    <tags>extra,topping,popular</tags>
+    <order>3</order>
+  </product>
+  <product id="68">
+    <name>Sub Oat Milk</name>
+    <category>ADD ONS</category>
+    <price>40</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Sub Oat Milk add on</description>
+    <image>sub_oat_milk_addon.jpg</image>
+    <tags>extra,milk,healthy</tags>
+    <order>4</order>
+  </product>
+  <product id="69">
+    <name>Espresso Shot</name>
+    <category>ADD ONS</category>
+    <price>40</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Espresso Shot add on</description>
+    <image>espresso_shot_addon.jpg</image>
+    <tags>extra,coffee,strong</tags>
+    <order>5</order>
+  </product>
+  <product id="70">
+    <name>Popping Bobba</name>
+    <category>ADD ONS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Popping Bobba add on</description>
+    <image>popping_bobba_addon.jpg</image>
+    <tags>extra,topping,popular</tags>
+    <order>6</order>
+  </product>
+  <!-- STARTERS -->
+  <product id="71">
+    <name>Fish &amp; Chips</name>
+    <category>STARTERS</category>
+    <price>200</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Fish &amp; Chips for sharing</description>
+    <image>fish_chips.jpg</image>
+    <tags>starter,seafood,savory,sharing</tags>
+    <order>1</order>
+  </product>
+  <product id="72">
+    <name>Bujoyjoy Mix</name>
+    <category>STARTERS</category>
+    <price>220</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Bujoyjoy Mix for sharing</description>
+    <image>bujoyjoy_mix.jpg</image>
+    <tags>starter,meat,savory,sharing,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="73">
+    <name>Flavored Fries</name>
+    <category>STARTERS</category>
+    <price>150</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Flavored Fries for sharing</description>
+    <image>flavored_fries.jpg</image>
+    <tags>starter,snack,sharing</tags>
+    <order>3</order>
+  </product>
+  <product id="74">
+    <name>Chicken Fingers</name>
+    <category>STARTERS</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken Fingers for sharing</description>
+    <image>chicken_fingers.jpg</image>
+    <tags>starter,meat,savory,sharing</tags>
+    <order>4</order>
+  </product>
+  <product id="75">
+    <name>Overload Nachos</name>
+    <category>STARTERS</category>
+    <price>220</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Overload Nachos for sharing</description>
+    <image>overload_nachos.jpg</image>
+    <tags>starter,snack,sharing,popular</tags>
+    <order>5</order>
+  </product>
+  <product id="76">
+    <name>Cheesy Bacon Fries</name>
+    <category>STARTERS</category>
+    <price>200</price>
+    <stock>29</stock>
+    <unit>serving</unit>
+    <description>Cheesy Bacon Fries for sharing</description>
+    <image>cheesy_bacon_fries.jpg</image>
+    <tags>starter,snack,sharing,popular</tags>
+    <order>6</order>
+  </product>
+  <product id="77">
+    <name>Garlic Parmesan Fries</name>
+    <category>STARTERS</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Garlic Parmesan Fries for sharing</description>
+    <image>garlic_parmesan_fries.jpg</image>
+    <tags>starter,snack,sharing</tags>
+    <order>7</order>
+  </product>
+  <product id="78">
+    <name>Jalapeño Cheese Sticks</name>
+    <category>STARTERS</category>
+    <price>140</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Jalapeño Cheese Sticks for sharing</description>
+    <image>jalapeno_cheese_sticks.jpg</image>
+    <tags>starter,snack,spicy,sharing</tags>
+    <order>8</order>
+  </product>
+  <!-- ALL DAY BREAKFAST -->
+  <product id="79">
+    <name>Spam Silog</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Spam Silog breakfast</description>
+    <image>spam_silog.jpg</image>
+    <tags>breakfast,meat,savory,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="80">
+    <name>Pork Tocino</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Pork Tocino breakfast</description>
+    <image>pork_tocino.jpg</image>
+    <tags>breakfast,meat,sweet,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="81">
+    <name>Garlic Tapa</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Garlic Tapa breakfast</description>
+    <image>garlic_tapa.jpg</image>
+    <tags>breakfast,meat,savory,popular</tags>
+    <order>3</order>
+  </product>
+  <product id="82">
+    <name>Bangus Silog</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Bangus Silog breakfast</description>
+    <image>bangus_silog.jpg</image>
+    <tags>breakfast,seafood,savory</tags>
+    <order>4</order>
+  </product>
+  <product id="83">
+    <name>Cornbeef Silog</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Cornbeef Silog breakfast</description>
+    <image>cornbeef_silog.jpg</image>
+    <tags>breakfast,meat,savory</tags>
+    <order>5</order>
+  </product>
+  <product id="84">
+    <name>Chicken &amp; Waffles</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>220</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken &amp; Waffles breakfast</description>
+    <image>chicken_waffles.jpg</image>
+    <tags>breakfast,meat,sweet,popular</tags>
+    <order>6</order>
+  </product>
+  <product id="85">
+    <name>Garlic Longganisa</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Garlic Longganisa breakfast</description>
+    <image>garlic_longganisa.jpg</image>
+    <tags>breakfast,meat,savory</tags>
+    <order>7</order>
+  </product>
+  <product id="86">
+    <name>Schublig Sausage</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Schublig Sausage breakfast</description>
+    <image>schublig_sausage.jpg</image>
+    <tags>breakfast,meat,savory</tags>
+    <order>8</order>
+  </product>
+  <product id="87">
+    <name>Cheesy Bacon Silog</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Cheesy Bacon Silog breakfast</description>
+    <image>cheesy_bacon_silog.jpg</image>
+    <tags>breakfast,meat,savory,popular</tags>
+    <order>9</order>
+  </product>
+  <product id="88">
+    <name>Waffle Breakfast Plate</name>
+    <category>ALL DAY BREAKFAST</category>
+    <price>200</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Waffle Breakfast Plate</description>
+    <image>waffle_breakfast_plate.jpg</image>
+    <tags>breakfast,sweet,popular</tags>
+    <order>10</order>
+  </product>
+  <!-- MAINS -->
+  <product id="89">
+    <name>Fish Fillet</name>
+    <category>MAINS</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Fish Fillet main dish</description>
+    <image>fish_fillet.jpg</image>
+    <tags>lunch,dinner,seafood,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="90">
+    <name>Pork Teriyaki</name>
+    <category>MAINS</category>
+    <price>190</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Pork Teriyaki main dish</description>
+    <image>pork_teriyaki.jpg</image>
+    <tags>lunch,dinner,meat,sweet,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="91">
+    <name>Kimchi Spam</name>
+    <category>MAINS</category>
+    <price>190</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Kimchi Spam main dish</description>
+    <image>kimchi_spam.jpg</image>
+    <tags>lunch,dinner,meat,spicy</tags>
+    <order>3</order>
+  </product>
+  <product id="92">
+    <name>Kimchi Bacon</name>
+    <category>MAINS</category>
+    <price>190</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Kimchi Bacon main dish</description>
+    <image>kimchi_bacon.jpg</image>
+    <tags>lunch,dinner,meat,spicy</tags>
+    <order>4</order>
+  </product>
+  <product id="93">
+    <name>Chicken Wings</name>
+    <category>MAINS</category>
+    <price>170</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken Wings (Buffalo, Teriyaki, Honey Bbq) main dish</description>
+    <image>chicken_wings.jpg</image>
+    <tags>lunch,dinner,meat,popular</tags>
+    <order>5</order>
+  </product>
+  <product id="94">
+    <name>Salisbury Steak</name>
+    <category>MAINS</category>
+    <price>170</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Salisbury Steak main dish</description>
+    <image>salisbury_steak.jpg</image>
+    <tags>lunch,dinner,meat,savory</tags>
+    <order>6</order>
+  </product>
+  <product id="95">
+    <name>Chicken Ala King</name>
+    <category>MAINS</category>
+    <price>220</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken Ala King main dish</description>
+    <image>chicken_ala_king.jpg</image>
+    <tags>lunch,dinner,meat,creamy,popular</tags>
+    <order>7</order>
+  </product>
+  <product id="96">
+    <name>Sweet &amp; Sour Fish</name>
+    <category>MAINS</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Sweet &amp; Sour Fish main dish</description>
+    <image>sweet_sour_fish.jpg</image>
+    <tags>lunch,dinner,seafood,sweet</tags>
+    <order>8</order>
+  </product>
+  <product id="97">
+    <name>Caramelized Spam</name>
+    <category>MAINS</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Caramelized Spam main dish</description>
+    <image>caramelized_spam.jpg</image>
+    <tags>lunch,dinner,meat,sweet</tags>
+    <order>9</order>
+  </product>
+  <product id="98">
+    <name>Chicken Adodo Flakes</name>
+    <category>MAINS</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken Adodo Flakes main dish</description>
+    <image>chicken_adodo_flakes.jpg</image>
+    <tags>lunch,dinner,meat,savory</tags>
+    <order>10</order>
+  </product>
+  <!-- PASTA -->
+  <product id="99">
+    <name>Chicken Alfredo</name>
+    <category>PASTA</category>
+    <price>200</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Chicken Alfredo pasta</description>
+    <image>chicken_alfredo.jpg</image>
+    <tags>lunch,dinner,pasta,creamy,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="100">
+    <name>Creamy Carbonara</name>
+    <category>PASTA</category>
+    <price>190</price>
+    <stock>29</stock>
+    <unit>serving</unit>
+    <description>Creamy Carbonara pasta</description>
+    <image>creamy_carbonara.jpg</image>
+    <tags>lunch,dinner,pasta,creamy,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="101">
+    <name>Tuna Sundried Tomato</name>
+    <category>PASTA</category>
+    <price>190</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Tuna Sundried Tomato pasta</description>
+    <image>tuna_sundried_tomato.jpg</image>
+    <tags>lunch,dinner,pasta,seafood</tags>
+    <order>3</order>
+  </product>
+  <!-- SANDWICHES -->
+  <product id="102">
+    <name>Ham &amp; Cheese</name>
+    <category>SANDWICHES</category>
+    <price>200</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Ham &amp; Cheese sandwich with fries</description>
+    <image>ham_cheese_sandwich.jpg</image>
+    <tags>lunch,dinner,sandwich,meat,popular</tags>
+    <order>1</order>
+  </product>
+  <product id="103">
+    <name>Clubhouse Sandwich</name>
+    <category>SANDWICHES</category>
+    <price>220</price>
+    <stock>30</stock>
+    <unit>serving</unit>
+    <description>Clubhouse Sandwich with fries</description>
+    <image>clubhouse_sandwich.jpg</image>
+    <tags>lunch,dinner,sandwich,meat,popular</tags>
+    <order>2</order>
+  </product>
+  <!-- SALAD -->
+  <product id="21">
+    <name>Kani Mango Salad</name>
+    <category>SALAD</category>
+    <price>220</price>
+    <stock>29</stock>
+    <unit>serving</unit>
+    <description>Kani Mango Salad for sharing</description>
+    <image>kani_mango_salad.jpg</image>
+    <tags>salad,seafood,refreshing,sharing</tags>
+    <order>1</order>
+  </product>
+  <product id="22">
+    <name>Chicken Tofu Salad</name>
+    <category>SALAD</category>
+    <price>220</price>
+    <stock>29</stock>
+    <unit>serving</unit>
+    <description>Chicken Tofu Salad for sharing</description>
+    <image>chicken_tofu_salad.jpg</image>
+    <tags>salad,meat,healthy,sharing</tags>
+    <order>2</order>
+  </product>
+  <product id="23">
+    <name>Chicken Ceasar Salad</name>
+    <category>SALAD</category>
+    <price>200</price>
+    <stock>29</stock>
+    <unit>serving</unit>
+    <description>Chicken Ceasar Salad for sharing</description>
+    <image>chicken_ceasar_salad.jpg</image>
+    <tags>salad,meat,healthy,sharing,popular</tags>
+    <order>3</order>
+  </product>
+  <!-- WAFFLES -->
+  <product id="24">
+    <name>Plain Waffle</name>
+    <category>WAFFLES</category>
+    <price>150</price>
+    <stock>29</stock>
+    <unit>piece</unit>
+    <description>Plain waffle for sharing</description>
+    <image>plain_waffle.jpg</image>
+    <tags>dessert,sweet,sharing</tags>
+    <order>1</order>
+  </product>
+  <product id="25">
+    <name>Biscoff Waffle</name>
+    <category>WAFFLES</category>
+    <price>180</price>
+    <stock>29</stock>
+    <unit>piece</unit>
+    <description>Biscoff waffle for sharing</description>
+    <image>biscoff_waffle.jpg</image>
+    <tags>dessert,sweet,sharing,popular</tags>
+    <order>2</order>
+  </product>
+  <product id="26">
+    <name>Oreo Loco</name>
+    <category>WAFFLES</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>piece</unit>
+    <description>Oreo Loco waffle for sharing</description>
+    <image>oreo_loco_waffle.jpg</image>
+    <tags>dessert,sweet,sharing,popular</tags>
+    <order>3</order>
+  </product>
+  <product id="27">
+    <name>Mango Graham</name>
+    <category>WAFFLES</category>
+    <price>190</price>
+    <stock>28</stock>
+    <unit>piece</unit>
+    <description>Mango Graham waffle for sharing</description>
+    <image>mango_graham_waffle.jpg</image>
+    <tags>dessert,sweet,sharing</tags>
+    <order>4</order>
+  </product>
+  <product id="28">
+    <name>Campfire Smores</name>
+    <category>WAFFLES</category>
+    <price>180</price>
+    <stock>30</stock>
+    <unit>piece</unit>
+    <description>Campfire Smores waffle for sharing</description>
+    <image>campfire_smores_waffle.jpg</image>
+    <tags>dessert,sweet,sharing,popular</tags>
+    <order>5</order>
+  </product>
+  <product id="29">
+    <name>Chocolate Almonds</name>
+    <category>WAFFLES</category>
+    <price>160</price>
+    <stock>30</stock>
+    <unit>piece</unit>
+    <description>Chocolate Almonds waffle for sharing</description>
+    <image>chocolate_almonds_waffle.jpg</image>
+    <tags>dessert,sweet,sharing</tags>
+    <order>6</order>
+  </product>
+  <!-- EXTRAS -->
+  <product id="30">
+    <name>Egg</name>
+    <category>EXTRAS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>piece</unit>
+    <description>Egg extra</description>
+    <image>egg.jpg</image>
+    <tags>extra,protein</tags>
+    <order>1</order>
+  </product>
+  <product id="31">
+    <name>Kimchi</name>
+    <category>EXTRAS</category>
+    <price>30</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Kimchi extra</description>
+    <image>kimchi.jpg</image>
+    <tags>extra,spicy</tags>
+    <order>2</order>
+  </product>
+  <product id="32">
+    <name>Plain Rice</name>
+    <category>EXTRAS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Plain Rice extra</description>
+    <image>plain_rice.jpg</image>
+    <tags>extra,staple</tags>
+    <order>3</order>
+  </product>
+  <product id="33">
+    <name>Garlic Rice</name>
+    <category>EXTRAS</category>
+    <price>25</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Garlic Rice extra</description>
+    <image>prod_6831eac3490685.27488752.jpg</image>
+    <tags>extra,staple,popular</tags>
+    <order>4</order>
+  </product>
+  <product id="34">
+    <name>Aioli Sauce</name>
+    <category>EXTRAS</category>
+    <price>20</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Aioli Sauce extra</description>
+    <image>aioli_sauce.jpg</image>
+    <tags>extra,sauce</tags>
+    <order>5</order>
+  </product>
+  <product id="35">
+    <name>Cheese Sauce</name>
+    <category>EXTRAS</category>
+    <price>30</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Cheese Sauce extra</description>
+    <image>cheese_sauce.jpg</image>
+    <tags>extra,sauce,popular</tags>
+    <order>6</order>
+  </product>
+  <product id="36">
+    <name>Salad Dressing</name>
+    <category>EXTRAS</category>
+    <price>40</price>
+    <stock>100</stock>
+    <unit>serving</unit>
+    <description>Salad Dressing extra</description>
+    <image>salad_dressing.jpg</image>
+    <tags>extra,sauce</tags>
+    <order>7</order>
+  </product>
+</products>
+<!-- 
+Temperature/Type:
+hot, cold
+coffee, non-coffee
+Taste/Flavor:
+sweet, savory, spicy
+creamy, refreshing
+strong
+Meal Type:
+breakfast, lunch, dinner
+starter, dessert
+snack
+Main Ingredient:
+meat, seafood
+pasta, sandwich
+Special Attributes:
+popular, new
+sharing
+healthy
+Extras/Add-ons:
+extra, topping, sauce
+staple, protein
+milk, flavor
+-->

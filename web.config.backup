@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <!-- Enable URL Rewriting -->
+        <rewrite>
+            <rules>
+                <!-- Redirect root to login -->
+                <rule name="Redirect to login" stopProcessing="true">
+                    <match url="^$" />
+                    <action type="Redirect" url="login.php" />
+                </rule>
+                
+                <!-- Handle admin routes -->
+                <rule name="Admin routes" stopProcessing="true">
+                    <match url="^admin/(.*)$" />
+                    <action type="Rewrite" url="admin/{R:1}" />
+                </rule>
+                
+                <!-- Handle user routes -->
+                <rule name="User routes" stopProcessing="true">
+                    <match url="^user/(.*)$" />
+                    <action type="Rewrite" url="user/{R:1}" />
+                </rule>
+            </rules>
+        </rewrite>
+        
+        <!-- Default document -->
+        <defaultDocument>
+            <files>
+                <clear />
+                <add value="index.php" />
+                <add value="login.php" />
+            </files>
+        </defaultDocument>
+        
+        <!-- Security headers -->
+        <httpProtocol>
+            <customHeaders>
+                <add name="X-Content-Type-Options" value="nosniff" />
+                <add name="X-Frame-Options" value="SAMEORIGIN" />
+                <add name="X-XSS-Protection" value="1; mode=block" />
+            </customHeaders>
+        </httpProtocol>
+        
+        <!-- Static file handling -->
+        <staticContent>
+            <mimeMap fileExtension=".xml" mimeType="application/xml" />
+            <mimeMap fileExtension=".json" mimeType="application/json" />
+        </staticContent>
+        
+        <!-- Error pages -->
+        <httpErrors errorMode="Detailed" />
+        
+        <!-- Directory browsing (disabled for security) -->
+        <directoryBrowse enabled="false" />
+    </system.webServer>
+    
+    <!-- PHP configuration -->
+    <system.web>
+        <compilation debug="true" />
+    </system.web>
+</configuration>
